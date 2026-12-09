@@ -51,7 +51,7 @@ Build and package for the Even Hub:
 
 ```bash
 npm run build
-npx @evenrealities/evenhub-cli pack app.json dist
+npm run pack   # tsc + vite build + evenhub pack
 ```
 
 ## Contributing templates
