@@ -1,6 +1,6 @@
 {
   "name": "@even-toolkit/create-even-app",
-  "version": "1.1.5",
+  "version": "1.2.0",
   "description": "Scaffold a new Even Realities G2 glasses app from a template gallery",
   "type": "module",
   "bin": {

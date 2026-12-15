@@ -21,7 +21,7 @@ npx @evenrealities/evenhub-simulator@latest http://localhost:5173
 
 ```bash
 npm run build
-npx @evenrealities/evenhub-cli pack app.json dist
+npm run pack   # tsc + vite build + evenhub pack
 ```
 
 Upload the generated `.ehpk` file to the Even Hub.

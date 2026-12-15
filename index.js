@@ -151,7 +151,8 @@ async function main() {
   console.log(`  npm run dev\n`);
   console.log(`  # Build for Even Hub:`);
   console.log(`  npm run build`);
-  console.log(`  npx @evenrealities/evenhub-cli pack app.json dist\n`);
+  console.log(`  npm run pack        # builds and creates the .ehpk for Even Hub`);
+  console.log(`  npm run qr          # QR code to open the dev server in the Even App\n`);
 }
 
 main().catch((err) => {

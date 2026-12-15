@@ -1,0 +1,13 @@
+{
+  "package_id": "{{PACKAGE_ID}}",
+  "edition": "202601",
+  "name": "{{DISPLAY_NAME}}",
+  "version": "0.1.0",
+  "min_sdk_version": "0.0.16",
+  "min_app_version": "2.2.10",
+  "entrypoint": "index.html",
+  "permissions": [
+    { "name": "network", "desc": "Required for app functionality" }
+  ],
+  "supported_languages": ["en"]
+}

@@ -56,7 +56,7 @@ export function AppGlasses() {
     deriveScreen,
     appName: '{{DISPLAY_NAME_UPPER}}',
     splash: appSplash,
-    getPageMode: (screen) => screen === 'home' ? 'home' : 'text',
+    getPageMode: (screen) => screen === 'home' ? 'main' : 'text',
     mainImageTiles: homeTiles,
   })
 
