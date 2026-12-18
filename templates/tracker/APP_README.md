@@ -17,6 +17,14 @@ Open [http://localhost:5173](http://localhost:5173) in your browser.
 npx @evenrealities/evenhub-simulator@latest http://localhost:5173
 ```
 
+## Test on the glasses
+
+```bash
+npm run dev:lan
+```
+
+`npm run dev` is only reachable from your computer. `npm run dev:lan` opens the dev server to every device on your network, so use it only on a network you trust and stop it when you finish.
+
 ## Build for Even Hub
 
 ```bash
