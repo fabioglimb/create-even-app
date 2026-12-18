@@ -148,7 +148,8 @@ async function main() {
   console.log(`Done! Next steps:\n`);
   console.log(`  cd ${appName}`);
   console.log(`  npm install`);
-  console.log(`  npm run dev\n`);
+  console.log(`  npm run dev`);
+  console.log(`  npm run dev:lan     # opens the dev server to your network, to test on the glasses\n`);
   console.log(`  # Build for Even Hub:`);
   console.log(`  npm run build`);
   console.log(`  npx @evenrealities/evenhub-cli pack app.json dist\n`);

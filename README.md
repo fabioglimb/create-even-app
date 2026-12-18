@@ -41,11 +41,21 @@ npm install
 npm run dev
 ```
 
+Needs Node.js 20.19 or later, or 22.12 or later.
+
 Test with the G2 simulator:
 
 ```bash
 npx @evenrealities/evenhub-simulator@latest http://localhost:5173
 ```
+
+Test on the glasses:
+
+```bash
+npm run dev:lan
+```
+
+`npm run dev` is only reachable from your computer. `npm run dev:lan` opens the dev server to every device on your network, so use it only on a network you trust and stop it when you finish.
 
 Build and package for the Even Hub:
 
